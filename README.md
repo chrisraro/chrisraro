@@ -1,12 +1,24 @@
 ## Hi, I'm Christian Raro 👋
 
-**Mid-level Full-Stack Developer** in Naga City, Philippines. I build production web apps with **Next.js, TypeScript and PostgreSQL**, and client sites on **WordPress and WooCommerce** with Philippine payment gateways. I also build AI automations with n8n and LLM APIs.
+**Mid-level Full-Stack Developer** in Naga City, Philippines. I build production web apps with **Next.js, TypeScript and PostgreSQL**, Android apps with **React Native and Expo**, and client sites on **WordPress and WooCommerce** with Philippine payment gateways. I also build AI automations with n8n and LLM APIs.
 
 Web Developer / AI Automation Specialist at **Online Creative Solutions** since Nov 2024. Open to full-time and freelance work.
 
 🌐 [Portfolio](https://christian-digital-portfolio.vercel.app) · 📄 [Résumé](https://christian-digital-portfolio.vercel.app/assets/resume/Raro,%20Christian%20F%20-%20Resume%20(DEV).pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/christian-raro) · ✉️ rarochristian029@gmail.com
 
 ---
+
+### Mobile apps, in testing now
+
+Android apps I build on my own in React Native and Expo. Four are my own products; Iskotify belongs to Online Creative Solutions.
+
+| App | What it does | Stack |
+|---|---|---|
+| **SendPics** · [site](https://getsendpics.com) · [about](https://christian-digital-portfolio.vercel.app/projects/sendpics) | Guests scan a QR code and their event photos land on the host's phone, with no app, account or internet needed | React Native, Expo, Kotlin, SQLite · Next.js, Neon |
+| **VouchSlip** · [site](https://vouchslip.vercel.app) · [about](https://christian-digital-portfolio.vercel.app/projects/vouchslip) | Takes a service job from quote to signed receipt, with before and after photos, offline | React Native, Expo, TypeScript, SQLite |
+| **Kleru** · [site](https://kleru.vercel.app) · [about](https://christian-digital-portfolio.vercel.app/projects/kleru) | Reads receipts on the phone and turns them into petty cash vouchers in Word or PDF, offline | React Native, Expo, SQLite, on-device OCR |
+| **Elnath** · [site](https://elnath.vercel.app) · [about](https://christian-digital-portfolio.vercel.app/projects/elnath) | Offline reviewer for the MARINA theoretical exam, with 4,180 public practice questions. Independent, not affiliated with MARINA | React Native, Expo, SQLite, FSRS |
+| **Iskotify** · [site](https://iskotify.ph) · [about](https://christian-digital-portfolio.vercel.app/projects/iskotify) | Free entrance-exam practice and a scholarship finder for Filipino students | React Native, Expo, Next.js, Supabase |
 
 ### What I've shipped
 
