@@ -17,10 +17,10 @@ Web Developer / AI Automation Specialist at **Online Creative Solutions** since 
 | **Lunad** · [app](https://para-naga.vercel.app) · [code](https://github.com/chrisraro/ParaNaga) | Commuter PWA for Naga City: jeepney trip planner, step-by-step guidance, admin review console (pre-launch) | Next.js, TypeScript, Neon Postgres + PostGIS, RLS, Playwright |
 | **SkimCare** · [app](https://skimcare-app.vercel.app) · [code](https://github.com/chrisraro/SkimCare) | AppBuildersPH Hackathon 2026 entry: reads an agreement on-device and explains key terms in English or Filipino | React Native, Expo, llama.cpp, ML Kit |
 | **OCS WP Control Panel** · [code](https://github.com/chrisraro/Wordpress-Websites-Control-Panel) | Manage, secure and report on client WordPress sites from one dashboard over MCP | Next.js, Supabase, MCP |
-| **BUCS PolicyPulse** · [code](https://github.com/chrisraro/BUCS-PolicyPulse) | RAG policy assistant with verifiable citations and an admin console | Next.js, Vercel AI SDK, LlamaIndex.TS, pgvector |
-| **Aman Group Web App** · [site](https://amangroup-webapp.enjoyrealty.com) · [code](https://github.com/chrisraro/aman-group-website) | Real-estate showcase, loan calculator and broker referral links | Next.js, TypeScript, Upstash |
+| **BUCS PolicyPulse** | RAG policy assistant with verifiable citations and an admin console | Next.js, Vercel AI SDK, LlamaIndex.TS, pgvector |
+| **Aman Group Web App** · [site](https://amangroup-webapp.enjoyrealty.com) | Real-estate showcase, loan calculator and broker referral links | Next.js, TypeScript, Upstash |
 | **Connecta PH** · [site](https://connectaph.vercel.app) · [code](https://github.com/chrisraro/connecta) | NFC and QR business cards that open on any phone, with lead capture | Next.js, Supabase, Resend |
-| **Giya** · [site](https://giya.ph) · [code](https://github.com/chrisraro/Giya-2.0) | Receipt-scanning rewards PWA for food and retail | Next.js, Supabase, PWA |
+| **Giya** · [site](https://giya.ph) | Receipt-scanning rewards PWA for food and retail | Next.js, Supabase, PWA |
 
 Plus 11 live client sites for hotels, tour operators, restaurants and review centres, including Azalea Baguio, Azalea Boracay, Graceland and ACAD1. [See them all →](https://christian-digital-portfolio.vercel.app/projects)
 
